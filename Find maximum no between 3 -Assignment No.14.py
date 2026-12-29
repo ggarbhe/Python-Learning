@@ -1,0 +1,5 @@
+num1 = int(input("Enter number 1: "))
+num2 = int(input("Enter number 2:"))
+num3 = int(input("Enter number 3:"))
+max = lambda num1,num2,num3: num1 if (num1 >= num2 and num1 >= num3) else (num2 if num2>= num3 else num3)
+print(max(num1,num2,num3))
